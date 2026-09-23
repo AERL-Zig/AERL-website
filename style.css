@@ -1,35 +1,64 @@
+/* =========================================
+   STYLE GENERAL
+========================================= */
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background: #f5f9ff; /* blanc légèrement bleu */
-     font-size: 16px;
+    background: #f5f9ff;
+    font-size: 16px;
 }
 
-/* HEADER */
+
+/* =========================================
+   HEADER
+========================================= */
+
 header {
-    background: #1e3a8a; /* bleu foncé */
+    background: #1e3a8a;
     color: white;
     padding: 25px;
     text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
 .hero {
     height: auto;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+
     text-align: center;
 
-    background: linear-gradient(
-        rgba(30,58,138,0.85),
-        rgba(59,130,246,0.85)
-    ),
-    url("images/backg.avif");
+    background:
+        linear-gradient(
+            rgba(30, 58, 138, 0.85),
+            rgba(59, 130, 246, 0.85)
+        ),
+        url("images/backg.avif");
 
     background-size: cover;
     background-position: center;
 
     color: white;
+
     padding: 20px;
 }
 
@@ -40,14 +69,20 @@ header {
 .hero p {
     font-size: 14px;
     max-width: 500px;
-    
 }
-.hero-background{
-    background: linear-gradient(
-           rgba(197, 209, 241, 0.8),
+
+
+/* =========================================
+   HERO BACKGROUND
+========================================= */
+
+.hero-background {
+    background:
+        linear-gradient(
+            rgba(197, 209, 241, 0.8),
             rgba(213, 224, 241, 0.8)
-    ),
-    url("images/backg.avif");
+        ),
+        url("images/backg.avif");
 
     background-size: cover;
     background-position: center;
@@ -57,352 +92,463 @@ header {
     padding: 50px 20px;
 }
 
+
+/* =========================================
+   BOUTONS
+========================================= */
+
 .btn {
-   background: white;
+    background: white;
     color: #1e3a8a;
+
     padding: 12px 25px;
+
     border-radius: 25px;
+
     text-decoration: none;
     font-weight: bold;
+
     transition: 0.3s;
 }
 
-.btn:hove r {
+.btn:hover {
     background: #1e3a8a;
     color: white;
 }
 
 
-/* NAVBAR */
+/* =========================================
+   NAVIGATION
+========================================= */
+
 nav {
     position: sticky;
     top: 0;
+
     display: flex;
-    backdrop-filter: blur(10px);
     justify-content: center;
     gap: 15px;
+
     background: white;
+
     padding: 12px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-     z-index: 1000;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+
+    z-index: 1000;
+
+    backdrop-filter: blur(10px);
+
+    flex-wrap: wrap;
 }
 
-/* boutons */
 nav a {
     color: #1e3a8a;
+
     padding: 10px 18px;
+
     text-decoration: none;
+
     font-weight: 600;
+
     border-radius: 25px;
+
+    border: 1px solid #e5e7eb;
+
     transition: 0.3s;
 }
 
-/* hover moderne */
 nav a:hover {
     background: #3b82f6;
     color: white;
+
+    transform: translateY(-2px);
 }
 
-/* bouton actif */
 nav a.active {
     background: #1e3a8a;
     color: white;
 }
-nav a {
-    border: 1px solid #e5e7eb;
-}
 
-nav a:hover {
-    transform: translateY(-2px);
-}
 
-/* CARTES (pour événements ou membres) */
-.card {
-    background: white;
-    padding: 20px;
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    max-width: 700px;
-    margin: auto;
-}
-.logo {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%; /* logo rond (style moderne) */
-    margin-bottom: 10px;
-}
-header {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
+/* =========================================
+   CONTAINER
+========================================= */
 
-.gallery {
-    width: 100%;
-    max-width: 200px;
-    margin: 5px;
-    border-radius: 10px;
-    display: inline-block;
-}
 .container {
     padding: 20px;
 }
 
-/* SECTION */
+
+/* =========================================
+   SECTION
+========================================= */
+
 .section {
     margin-bottom: 20px;
+
+    padding: 15px 10px;
+
+    text-align: center;
 }
 
 .section-title {
     font-size: 24px;
+
     color: #1e3a8a;
+
     display: flex;
     justify-content: center;
     align-items: center;
+
     gap: 10px;
 }
+
 .section h2 {
     color: #1e3a8a;
+
     margin-bottom: 10px;
-     text-align: center;
-}
 
-/* CARD */
-.section {
-    padding: 15px 10px;
     text-align: center;
-}
-
-.card {
-    max-width: 800px;
-    margin: auto;
-    background: rgba(255,255,255,0.7);
-    backdrop-filter: blur(10px);
-    border-radius: 15px;
-    padding: 25px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-}
-.card {
-    transition: 0.3s;
-}.card p {
-    line-height: 1.8;
-    font-size: 16px;
-    color: #334155;
-    text-align: justify;
-}
-
-
-.card:hover {
-    transform: translateY(-5px);
-}
-/* VALEURS */
-.values-grid {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 15px;
-    margin-top: 15px;
-}
-
-.value-card {
-    background: white;
-    padding: 15px;
-    border-radius: 15px;
-    text-align: center;
-    cursor: pointer;
-    transition: 0.3s;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-}
-
-/* effet hover */
-.value-card:hover {
-    transform: translateY(-5px);
-    background: #3b82f6;
-    color: white;
-}
-.value-card {
-    border: 2px solid transparent;
-}
-
-.value-card:hover {
-    border: 2px solid #3b82f6;
-}
-.icon {
-    width: 40px;
-    height: 40px;
-    margin-bottom: 10px;
-}
-.section-title {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #1e3a8a;
-    justify-content: center;
 }
 
 .section-icon {
     width: 35px;
     height: 35px;
 }
-.university-gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 15px;
-    padding: 20px;
-}
-.university-gallery .gallery-card{
+
+
+/* =========================================
+   CARD GENERAL
+========================================= */
+
+.card {
+    background: rgba(255, 255, 255, 0.7);
+
+    backdrop-filter: blur(10px);
+
     border-radius: 15px;
-    overflow: hidden;
-    background: white;
+
+    padding: 25px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+    max-width: 800px;
+
+    margin: auto;
+
     transition: 0.3s;
 }
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card p {
+    line-height: 1.8;
+
+    font-size: 16px;
+
+    color: #334155;
+
+    text-align: justify;
+}
+
+
+/* =========================================
+   VALEURS
+========================================= */
+
+.values-grid {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 15px;
+
+    margin-top: 15px;
+}
+
+.value-card {
+    background: white;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    border: 2px solid transparent;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+
+    background: #3b82f6;
+
+    color: white;
+
+    border: 2px solid #3b82f6;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   GALERIE UNIVERSITE
+========================================= */
+
+.university-gallery {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 15px;
+
+    padding: 20px;
+}
+
+.university-gallery .gallery-card {
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    background: white;
+
+    transition: 0.3s;
+}
+
 .university-gallery .gallery-card img {
     width: 100%;
+
     height: 180px;
+
     object-fit: cover;
-    display: block;;
+
+    display: block;
 }
 
-.university-gallery .gallery-card:hover{
+.university-gallery .gallery-card:hover {
     transform: scale(1.03);
 }
-/* GALERIE */
-.gallery-grid{
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:18px;
-    padding:20px;
+
+
+/* =========================================
+   GALERIE
+========================================= */
+
+.gallery-grid {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    padding: 20px;
 }
 
-/* Chaque carte image */
-.gallery-card{
-    width:280px;
-    border-radius:16px;
-    overflow:hidden;
-    background:white;
-    box-shadow:0 8px 20px rgba(0,0,0,0.10);
-    transition:0.3s ease;
+.gallery-card {
+    width: 280px;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    background: white;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+
+    transition: 0.3s ease;
 }
 
-/* Effet hover */
-.gallery-card:hover{
-    transform:translateY(-5px);
-    box-shadow:0 12px 25px rgba(0,0,0,0.15);
+.gallery-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.15);
 }
 
-/* Image */
-.gallery-card img{
-    width:100%;
-    height:260px;
-    object-fit:cover;
-    display:block;
-    transition:0.3s ease;
+.gallery-card img {
+    width: 100%;
+
+    height: 260px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: 0.3s ease;
 }
 
-/* Zoom léger sur image au survol */
-.gallery-card:hover img{
-    transform:scale(1.05);
+/*
+   Le zoom reste uniquement pour la galerie.
+   Il ne concerne PAS les couvertures d'événements.
+*/
+
+.gallery-card:hover img {
+    transform: scale(1.05);
 }
 
 .gallery-grid img {
     width: 100%;
+
     border-radius: 10px;
 }
-.pres-row{
-    display:flex;
-    justify-content:center;
-    gap:20px;
-    flex-wrap:wrap;
-    margin-bottom:25px;
+
+
+/* =========================================
+   PRESIDENTS
+========================================= */
+
+.pres-row {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 25px;
 }
 
-.pres-card{
-    width:240px;
-    background:white;
-    border-radius:18px;
-    padding:20px;
-    text-align:center;
-    box-shadow:0 8px 20px rgba(0,0,0,0.08);
-    transition:0.3s;
+.pres-card {
+    width: 240px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
 }
 
-.pres-card:hover{
-    transform:translateY(-5px);
+.pres-card:hover {
+    transform: translateY(-5px);
 }
 
-.founder{
-    width:320px;
+.founder {
+    width: 320px;
 }
 
 .pres-card img,
-.avatar{
-    width:95px;
-    height:95px;
-    border-radius:50%;
-    margin:auto;
-    margin-bottom:12px;
+.avatar {
+    width: 95px;
+    height: 95px;
+
+    border-radius: 50%;
+
+    margin: auto;
+
+    margin-bottom: 12px;
 }
 
-.pres-card img{
-    object-fit:cover;
+.pres-card img {
+    object-fit: cover;
 }
 
-.founder img{
-    width:145px;
-    height:145px;
-    border:4px solid #3b82f6;
+.founder img {
+    width: 145px;
+    height: 145px;
+
+    border: 4px solid #3b82f6;
 }
 
-.avatar{
-    background:#1e3a8a;
-    color:white;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    font-size:28px;
-    font-weight:bold;
+.avatar {
+    background: #1e3a8a;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 28px;
+
+    font-weight: bold;
 }
 
 .pres-card h3,
-.pres-card h4{
-    color:#1e3a8a;
-    margin:10px 0;
+.pres-card h4 {
+    color: #1e3a8a;
+
+    margin: 10px 0;
 }
 
-.pres-card span{
-    background:#1e3a8a;
-    color:white;
-    padding:6px 14px;
-    border-radius:20px;
-}
+.pres-card span {
+    background: #1e3a8a;
 
-/* FOOTER */
-   .footer {
-    background: #0f172a;
     color: white;
+
+    padding: 6px 14px;
+
+    border-radius: 20px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background: #0f172a;
+
+    color: white;
+
     margin-top: 50px;
+
     padding-top: 40px;
 }
 
 .footer-container {
     width: 90%;
+
     margin: auto;
+
     display: grid;
+
     grid-template-columns: repeat(3, 1fr);
+
     gap: 30px;
 }
 
 .footer-box h3 {
     margin-bottom: 15px;
+
     color: #60a5fa;
 }
 
 .footer-box p,
 .footer-box a {
     font-size: 14px;
+
     color: #cbd5e1;
+
     text-decoration: none;
+
     display: block;
+
     margin-bottom: 8px;
 }
 
@@ -412,391 +558,1241 @@ header {
 
 .footer-bottom {
     text-align: center;
-    border-top: 1px solid rgba(255,255,255,0.1);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
     margin-top: 30px;
+
     padding: 15px;
+
     font-size: 13px;
+
     color: #94a3b8;
 }
 
+
+/* =========================================
+   ÉVÉNEMENTS
+========================================= */
+
+.events-hero {
+    background:
+        linear-gradient(
+            rgba(30, 58, 138, 0.85),
+            rgba(59, 130, 246, 0.85)
+        ),
+        url("images/backg.avif");
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 70px 20px;
+}
+
+.events-hero h2 {
+    font-size: 32px;
+
+    margin: 0;
+}
+
+
+/* GRILLE */
+/* =========================================================
+   ÉVÉNEMENTS
+   ========================================================= */
+
+.events-section{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+    gap:20px;
+    padding:40px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Carte événement */
+.event-card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    padding:0;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+
+    display:flex;
+    flex-direction:column;
+}
+
+/* La carte bouge légèrement, mais PAS l'image */
+.event-card:hover{
+    transform:translateY(-5px);
+}
+
+/* Image événement */
+.event-image{
+    width:100%;
+    height:180px;
+
+    /*
+       contain permet de voir l'image entière
+       sans la couper ni la zoomer.
+    */
+    object-fit:contain;
+    object-position:center;
+
+    display:block;
+
+    background:#f1f5f9;
+
+    /* Aucun zoom */
+    transition:none;
+    transform:none;
+}
+
+/* Aucun zoom de l'image au survol */
+.event-card:hover .event-image{
+    transform:none;
+}
+
+/* Date */
+.date{
+    display:inline-block;
+
+    background:#1e3a8a;
+    color:white;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+    margin:20px 20px 0;
+}
+
+/* Catégorie */
+.event-category{
+    display:inline-block;
+
+    width:fit-content;
+
+    background:#e8f5e9;
+    color:#198754;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+    font-weight:600;
+
+    margin:15px 20px 0;
+}
+
+/* Titre */
+.event-card h3{
+    color:#1e3a8a;
+
+    margin:15px 20px 10px;
+
+    font-size:22px;
+}
+
+/* Description */
+.event-card p{
+    color:#475569;
+
+    line-height:1.6;
+
+    margin:0 20px 10px;
+}
+
+/* Lieu et heure */
+.place{
+    display:block;
+
+    margin:8px 20px;
+
+    color:#64748b;
+}
+
+/* Bouton galerie */
+.event-gallery-link{
+    margin:15px 20px 20px;
+}
+
+.btn-en-savoir-plus{
+    display:inline-block;
+
+    background:#1e3a8a;
+    color:white;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:0.2s;
+}
+
+.btn-en-savoir-plus:hover{
+    background:#3b82f6;
+    transform:translateY(-2px);
+}
+
+/* =========================================
+   CONTENU DE L'ÉVÉNEMENT
+========================================= */
+
+.event-content {
+    padding: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+}
+
+
+/* CATEGORIE */
+
+.event-category {
+    display: inline-block;
+
+    width: fit-content;
+
+    background: #e0ecff;
+
+    color: #1e3a8a;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    margin: 0 0 10px 0;
+}
+
+
+/* TITRE */
+
+.event-card h3 {
+    color: #1e3a8a;
+
+    margin-top: 5px;
+
+    margin-bottom: 12px;
+
+    font-size: 21px;
+}
+
+
+/* DESCRIPTION */
+
+.event-description {
+    color: #475569;
+
+    line-height: 1.7;
+
+    font-size: 15px;
+
+    margin-bottom: 15px;
+}
+
+.event-description p {
+    margin: 0;
+}
+
+
+/* LIEN PHOTOS */
+
+.event-gallery-link {
+    margin-top: auto;
+
+    padding-top: 10px;
+}
+
+
+/* BOUTON PHOTOS */
+
+.btn-en-savoir-plus {
+    display: inline-block;
+
+    background: #1e3a8a;
+
+    color: white;
+
+    padding: 10px 18px;
+
+    border-radius: 25px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.btn-en-savoir-plus:hover {
+    background: #3b82f6;
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+
+/* PHOTOS A VENIR */
+
+.event-no-album {
+    display: inline-block;
+
+    color: #64748b;
+
+    background: #f1f5f9;
+
+    padding: 9px 14px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   MEMBRES
+========================================= */
+
+.member-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+
+    padding: 20px;
+}
+
+.member-card {
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.member-card:hover {
+    transform: translateY(-5px);
+}
+
+.member-card h3 {
+    color: #1e3a8a;
+}
+
+.member-card p {
+    color: #64748b;
+}
+
+
+/* =========================================
+   COMMISSIONS
+========================================= */
+
+.commission-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 20px;
+
+    padding: 20px;
+}
+
+.commission-card {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.commission-card:hover {
+    transform: translateY(-5px);
+}
+
+.commission-card h3 {
+    color: #1e3a8a;
+}
+
+
+/* =========================================
+   SECTION REJOINDRE
+========================================= */
+
+.join-section {
+    background:
+        linear-gradient(
+            rgba(30, 58, 138, 0.95),
+            rgba(59, 130, 246, 0.95)
+        );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    border-radius: 20px;
+
+    margin: 40px 20px;
+}
+
+.join-section h2 {
+    font-size: 32px;
+
+    margin-bottom: 15px;
+}
+
+.join-section p {
+    max-width: 650px;
+
+    margin: auto;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+.join-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    margin-top: 25px;
+}
+
+.join-main-btn,
+.info-btn {
+    display: inline-block;
+
+    padding: 14px 24px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.join-main-btn {
+    background: white;
+
+    color: #1e3a8a;
+}
+
+.join-main-btn:hover {
+    background: #1e3a8a;
+
+    color: white;
+
+    border: 2px solid white;
+}
+
+.info-btn {
+    background: transparent;
+
+    color: white;
+
+    border: 2px solid white;
+}
+
+.info-btn:hover {
+    background: white;
+
+    color: #1e3a8a;
+}
+
+.join-main-btn:hover,
+.info-btn:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   CONNEXION
+========================================= */
+
+.login-section {
+    min-height: 70vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+.login-box {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.08);
+
+    width: 100%;
+
+    max-width: 420px;
+}
+
+.login-box h2 {
+    text-align: center;
+
+    color: #1e3a8a;
+
+    margin-bottom: 25px;
+}
+
+.login-box form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.login-box input {
+    padding: 14px;
+
+    border: 1px solid #dbeafe;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+}
+
+.login-box button {
+    background: #1e3a8a;
+
+    color: white;
+
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: #3b82f6;
+}
+
+.login-links {
+    margin-top: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    text-align: center;
+}
+
+.login-links a {
+    color: #1e3a8a;
+
+    text-decoration: none;
+}
+
+
+/* =========================================
+   RESPONSIVE TABLETTE
+========================================= */
+
 @media (max-width: 768px) {
-     .gallery {
+
+    .gallery {
         max-width: 100%;
+
         display: block;
+
         margin-bottom: 10px;
     }
 
     h1 {
         font-size: 26px;
+
         text-align: center;
     }
 
     nav {
         flex-direction: column;
+
+        align-items: stretch;
     }
 
     nav a {
         padding: 10px;
-        text-align: center;
-    }
-     nav {
-        flex-wrap: wrap;
-    }
 
-    nav a {
+        text-align: center;
+
         font-size: 14px;
-        padding: 8px 12px;
     }
 
     .logo {
         width: 60px;
+
         height: 60px;
     }
-}
-@media (max-width: 768px) {
+
+
+    /* VALEURS */
 
     .values-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns:
+            repeat(2, 1fr);
     }
+
+
+    /* GALERIE */
 
     .gallery-grid {
         grid-template-columns: 1fr;
     }
 
+
     .section h2 {
         text-align: center;
     }
 
-}
-@media (max-width: 768px) {
+
+    /* FOOTER */
 
     .footer-container {
         grid-template-columns: 1fr;
+
         text-align: center;
     }
 
-}
-@media (max-width:768px){
 
-.university-gallery{
-    grid-template-columns: 1fr;
+    /* UNIVERSITE */
+
+    .university-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .university-gallery .gallery-card img {
+        height: 220px;
+    }
+
+
+    /* PRESIDENTS */
+
+    .pres-card {
+        width: 100%;
+
+        max-width: 280px;
+    }
+
+    .founder {
+        max-width: 300px;
+    }
+
+
+    /* EVENEMENTS */
+
+    .events-hero {
+        padding: 50px 20px;
+    }
+
+    .events-hero h2 {
+        font-size: 24px;
+    }
+
+    .events-section {
+        grid-template-columns: 1fr;
+
+        padding: 20px 10px;
+
+        gap: 20px;
+    }
+
+    .event-image {
+        height: 210px;
+    }
+
+
+    /* REJOINDRE */
+
+    .join-section h2 {
+        font-size: 24px;
+    }
+
+    .join-main-btn {
+        width: 90%;
+
+        max-width: 280px;
+    }
+
+    .join-buttons {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .join-main-btn,
+    .info-btn {
+        width: 90%;
+
+        max-width: 280px;
+
+        text-align: center;
+    }
 }
 
-.university-gallery .gallery-card img{
+
+/* =========================================
+   RESPONSIVE TELEPHONE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .event-image {
+        height: 190px;
+    }
+
+    .event-content {
+        padding: 17px;
+    }
+
+    .event-card h3 {
+        font-size: 19px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================================================
+   CORRECTION DEFINITIVE - IMAGES DES EVENEMENTS
+========================================================= */
+
+.events-section .event-card {
+    overflow: hidden;
+}
+
+.events-section .event-image-container {
+    width: 100%;
     height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    overflow: hidden;
 }
 
-}
-@media (max-width:768px){
-
-.pres-card{
-    width:100%;
-    max-width:280px;
-}
-
-.founder{
-    max-width:300px;
+.events-section .event-image-container .event-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain !important;
+    object-position: center;
+    display: block;
+    transform: none !important;
+    transition: none !important;
 }
 
-}
-.events-hero{
-    background: linear-gradient(
-        rgba(30,58,138,0.85),
-        rgba(59,130,246,0.85)
-    ),
-    url("images/backg.avif");
-
-    background-size: cover;
-    background-position: center;
-    color: white;
-    text-align: center;
-    padding: 70px 20px;
+/* Aucun zoom au passage de la souris */
+.events-section .event-card:hover .event-image,
+.events-section .event-card:hover .event-image-container .event-image {
+    transform: none !important;
+    scale: 1 !important;
 }
 
-.events-hero h2{
-    font-size: 32px;
+/* Sur mobile */
+@media (max-width: 768px) {
+    .events-section .event-image-container {
+        height: 180px;
+    }
 }
 
-.events-section{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
-    gap: 20px;
-    padding: 40px 20px;
+/* =========================================================
+   PAGE PRÉSIDENTS
+   ========================================================= */
+
+.presidents-grid {
+    display: grid !important;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+
+    column-gap: 24px !important;
+    row-gap: 24px !important;
+
+    width: 100% !important;
+
+    margin: 30px auto !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
 }
 
-.event-card{
-    background: white;
-    border-radius: 18px;
-    padding: 25px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-    transition: 0.3s;
+
+/* =========================================================
+   CARTE PRÉSIDENT
+   ========================================================= */
+
+.presidents-grid .president-card {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+
+    padding: 20px 15px !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+
+    border-radius: 15px !important;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10) !important;
+
+    text-align: center !important;
+
+    overflow: hidden !important;
 }
 
-.event-card:hover{
-    transform: translateY(-5px);
+
+/* =========================================================
+   PHOTO
+   ========================================================= */
+
+.presidents-grid .president-photo-wrapper {
+    display: flex !important;
+
+    justify-content: center !important;
+    align-items: center !important;
+
+    margin-bottom: 15px !important;
 }
 
-.date{
-    background:#1e3a8a;
-    color:white;
-    padding:6px 12px;
-    border-radius:20px;
-    font-size:14px;
+
+.presidents-grid .president-photo-wrapper img,
+.presidents-grid .president-photo-wrapper .avatar {
+    width: 110px !important;
+    height: 110px !important;
+
+    object-fit: cover !important;
+
+    border-radius: 50% !important;
+
+    display: block !important;
 }
 
-.event-card h3{
-    color:#1e3a8a;
-    margin-top:15px;
+
+/* =========================================================
+   INFORMATIONS
+   ========================================================= */
+
+.presidents-grid .president-info {
+    text-align: center !important;
 }
 
-.place{
-    display:block;
-    margin-top:15px;
-    color:#64748b;
-}
-@media (max-width:768px){
 
-.events-hero h2{
-    font-size:24px;
+.presidents-grid .president-info h3 {
+    margin: 8px 0 !important;
+
+    font-size: 17px !important;
+
+    line-height: 1.3 !important;
 }
 
-.events-section{
-    padding:20px 10px;
+
+.presidents-grid .president-poste {
+    margin: 6px 0 !important;
+
+    font-size: 14px !important;
 }
 
-}
-.member-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:20px;
-    padding:20px;
+
+.presidents-grid .president-mandat {
+    margin: 6px 0 !important;
+
+    font-size: 13px !important;
 }
 
-.member-card{
-    background:white;
-    border-radius:18px;
-    padding:25px;
-    text-align:center;
-    box-shadow:0 8px 20px rgba(0,0,0,0.08);
-    transition:0.3s;
+
+.presidents-grid .president-bio {
+    margin-top: 10px !important;
+
+    font-size: 12px !important;
+
+    line-height: 1.4 !important;
 }
 
-.member-card:hover{
-    transform:translateY(-5px);
+
+/* =========================================================
+   FONDATEUR
+   ========================================================= */
+
+.presidents-grid .badge-founder {
+    display: inline-block !important;
+
+    margin-bottom: 8px !important;
+
+    padding: 5px 10px !important;
+
+    border-radius: 20px !important;
+
+    font-size: 11px !important;
 }
 
-.member-card h3{
-    color:#1e3a8a;
+
+/* =========================================================
+   TABLETTE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .presidents-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+
+        column-gap: 18px !important;
+        row-gap: 18px !important;
+    }
+
+    .presidents-grid .president-photo-wrapper img,
+    .presidents-grid .president-photo-wrapper .avatar {
+        width: 100px !important;
+        height: 100px !important;
+    }
 }
 
-.member-card p{
-    color:#64748b;
+
+/* =========================================================
+   TÉLÉPHONE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .presidents-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        column-gap: 12px !important;
+        row-gap: 12px !important;
+    }
+
+    .presidents-grid .president-card {
+        padding: 15px 8px !important;
+    }
+
+    .presidents-grid .president-photo-wrapper img,
+    .presidents-grid .president-photo-wrapper .avatar {
+        width: 80px !important;
+        height: 80px !important;
+    }
+
+    .presidents-grid .president-info h3 {
+        font-size: 14px !important;
+    }
+
+    .presidents-grid .president-poste {
+        font-size: 12px !important;
+    }
+
+    .presidents-grid .president-mandat {
+        font-size: 11px !important;
+    }
 }
 
-.avatar{
-    width:70px;
-    height:70px;
-    border-radius:50%;
-    background:#1e3a8a;
-    color:white;
-    margin:auto;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    font-weight:bold;
-    font-size:22px;
-    margin-bottom:15px;
+
+/* =========================================================
+   TRÈS PETIT TÉLÉPHONE
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+    .presidents-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        column-gap: 8px !important;
+        row-gap: 8px !important;
+    }
+
+    .presidents-grid .president-card {
+        padding: 12px 6px !important;
+    }
+
+    .presidents-grid .president-photo-wrapper img,
+    .presidents-grid .president-photo-wrapper .avatar {
+        width: 70px !important;
+        height: 70px !important;
+    }
 }
 
-.commission-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-    padding:20px;
+/* =========================================================
+   BUREAU EXÉCUTIF — DISPOSITION HORIZONTALE
+   ========================================================= */
+
+.bureau-grid {
+    display: grid !important;
+
+    /* 4 cartes par ligne sur ordinateur */
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+
+    column-gap: 24px !important;
+    row-gap: 24px !important;
+
+    width: 100% !important;
+
+    margin: 30px auto !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
 }
 
-.commission-card{
-    background:white;
-    padding:25px;
-    border-radius:18px;
-    box-shadow:0 8px 20px rgba(0,0,0,0.08);
-    transition:0.3s;
+
+/* =========================================================
+   CARTE DU BUREAU
+   ========================================================= */
+
+.bureau-grid .bureau-card {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+
+    padding: 20px 15px !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+
+    border-radius: 15px !important;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10) !important;
+
+    text-align: center !important;
+
+    overflow: hidden !important;
 }
 
-.commission-card:hover{
-    transform:translateY(-5px);
+
+/* =========================================================
+   PHOTO
+   ========================================================= */
+
+.bureau-grid .bureau-photo {
+    display: flex !important;
+
+    justify-content: center !important;
+    align-items: center !important;
+
+    margin-bottom: 15px !important;
 }
 
-.commission-card h3{
-    color:#1e3a8a;
-}
-.join-section{
-    background:linear-gradient(
-        rgba(30,58,138,0.95),
-        rgba(59,130,246,0.95)
-    );
-    color:white;
-    text-align:center;
-    padding:60px 20px;
-    border-radius:20px;
-    margin:40px 20px;
+
+.bureau-grid .bureau-photo img,
+.bureau-grid .bureau-placeholder {
+    width: 110px !important;
+    height: 110px !important;
+
+    object-fit: cover !important;
+
+    border-radius: 50% !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 auto !important;
 }
 
-.join-section h2{
-    font-size:32px;
-    margin-bottom:15px;
+
+/* Avatar lorsqu'il n'y a pas de photo */
+
+.bureau-grid .bureau-placeholder {
+    background: #23439a !important;
+
+    color: white !important;
+
+    font-size: 28px !important;
+
+    font-weight: bold !important;
 }
 
-.join-section p{
-    max-width:650px;
-    margin:auto;
-    line-height:1.8;
-    margin-bottom:25px;
+
+/* =========================================================
+   NOM
+   ========================================================= */
+
+.bureau-grid .bureau-card h3 {
+    margin: 8px 0 !important;
+
+    font-size: 17px !important;
+
+    line-height: 1.3 !important;
 }
 
-.join-main-btn{
-    display:inline-block;
-    background:white;
-    color:#1e3a8a;
-    padding:14px 28px;
-    border-radius:30px;
-    font-weight:bold;
-    text-decoration:none;
-    transition:0.3s;
+
+/* =========================================================
+   POSTE
+   ========================================================= */
+
+.bureau-grid .bureau-poste {
+    margin: 6px 0 !important;
+
+    font-size: 14px !important;
+
+    font-weight: 600 !important;
 }
 
-.join-main-btn:hover{
-    background:#1e3a8a;
-    color:white;
-    border:2px solid white;
-    transform:translateY(-3px);
-}
-@media (max-width:768px){
 
-.join-section h2{
-    font-size:24px;
-}
+/* =========================================================
+   TÉLÉPHONE / EMAIL
+   ========================================================= */
 
-.join-main-btn{
-    width:90%;
-    max-width:280px;
-}
+.bureau-grid .bureau-contact {
+    display: flex !important;
 
-}
-.join-buttons{
-    display:flex;
-    justify-content:center;
-    gap:15px;
-    flex-wrap:wrap;
-    margin-top:25px;
+    flex-direction: column !important;
+
+    gap: 5px !important;
+
+    margin-top: 10px !important;
+
+    font-size: 12px !important;
+
+    line-height: 1.4 !important;
+
+    word-break: break-word !important;
 }
 
-.join-main-btn,
-.info-btn{
-    display:inline-block;
-    padding:14px 24px;
-    border-radius:30px;
-    text-decoration:none;
-    font-weight:bold;
-    transition:0.3s;
+
+/* =========================================================
+   TABLETTE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .bureau-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+
+        column-gap: 18px !important;
+        row-gap: 18px !important;
+    }
+
+    .bureau-grid .bureau-photo img,
+    .bureau-grid .bureau-placeholder {
+        width: 100px !important;
+        height: 100px !important;
+    }
 }
 
-.join-main-btn{
-    background:white;
-    color:#1e3a8a;
+
+/* =========================================================
+   TÉLÉPHONE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .bureau-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        column-gap: 12px !important;
+        row-gap: 12px !important;
+    }
+
+    .bureau-grid .bureau-card {
+        padding: 15px 8px !important;
+    }
+
+    .bureau-grid .bureau-photo img,
+    .bureau-grid .bureau-placeholder {
+        width: 85px !important;
+        height: 85px !important;
+    }
+
+    .bureau-grid .bureau-card h3 {
+        font-size: 14px !important;
+    }
+
+    .bureau-grid .bureau-poste {
+        font-size: 12px !important;
+    }
+
+    .bureau-grid .bureau-contact {
+        font-size: 11px !important;
+    }
 }
 
-.join-main-btn:hover{
-    background:#1e3a8a;
-    color:white;
-    border:2px solid white;
+
+/* =========================================================
+   TRÈS PETIT TÉLÉPHONE
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+    .bureau-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        column-gap: 8px !important;
+        row-gap: 8px !important;
+    }
+
+    .bureau-grid .bureau-card {
+        padding: 12px 6px !important;
+    }
+
+    .bureau-grid .bureau-photo img,
+    .bureau-grid .bureau-placeholder {
+        width: 70px !important;
+        height: 70px !important;
+    }
 }
 
-.info-btn{
-    background:transparent;
-    color:white;
-    border:2px solid white;
-}
-
-.info-btn:hover{
-    background:white;
-    color:#1e3a8a;
-}
-@media (max-width:768px){
-
-.join-buttons{
-    flex-direction:column;
-    align-items:center;
-}
-
-.join-main-btn,
-.info-btn{
-    width:90%;
-    max-width:280px;
-    text-align:center;
-}
-
-}
-.login-section{
-    min-height:70vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    padding:40px 20px;
-}
-
-.login-box{
-    background:white;
-    padding:35px;
-    border-radius:20px;
-    box-shadow:0 10px 25px rgba(0,0,0,0.08);
-    width:100%;
-    max-width:420px;
-}
-
-.login-box h2{
-    text-align:center;
-    color:#1e3a8a;
-    margin-bottom:25px;
-}
-
-.login-box form{
-    display:flex;
-    flex-direction:column;
-    gap:15px;
-}
-
-.login-box input{
-    padding:14px;
-    border:1px solid #dbeafe;
-    border-radius:12px;
-    font-size:16px;
-}
-
-.login-box button{
-    background:#1e3a8a;
-    color:white;
-    border:none;
-    padding:14px;
-    border-radius:12px;
-    font-weight:bold;
-    cursor:pointer;
-    transition:0.3s;
-}
-
-.login-box button:hover{
-    background:#3b82f6;
-}
-
-.login-links{
-    margin-top:20px;
-    display:flex;
-    flex-direction:column;
-    gap:10px;
-    text-align:center;
-}
-
-.login-links a{
-    color:#1e3a8a;
-    text-decoration:none;
-}
